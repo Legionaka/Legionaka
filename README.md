@@ -64,32 +64,46 @@ legion:
 
 <a href="https://github.com/Legionaka/vuln_checker"><img src="https://placehold.co/1600x900/0d1117/484f58?text=VulnWatch+screenshot&font=roboto" alt="VulnWatch screenshot" width="100%"></a>
 
-### [VulnWatch](https://github.com/Legionaka/vuln_checker)
-<img src="https://img.shields.io/badge/status-in_progress-30363d?style=flat-square&labelColor=161b22" alt="In progress">
+<h3><a href="https://github.com/Legionaka/vuln_checker">VulnWatch</a></h3>
+
+<img src="https://img.shields.io/badge/status-in_progress-30363d?style=flat-square&labelColor=161b22" alt="In progress">&nbsp;<sub>Security · Backend</sub>
 
 Vulnerability intelligence feed. Pulls in security advisories, updates and community discussion, and gives each item a verification level using deterministic rules, not AI.
+
+<sub><b>KEY RESULTS</b></sub>
 
 - **Scale:** [ADD NUMBER] advisories ingested from [ADD NUMBER] sources
 - **Speed:** search results in [ADD TIME, e.g. under 200 ms]
 - **Reliability:** [ADD RESULT, e.g. test coverage %, uptime, or jobs processed per hour]
 
+<br>
+
 <a href="https://github.com/Legionaka/vuln_checker"><img src="https://img.shields.io/badge/view_repo-%E2%86%92-0d1117?style=for-the-badge&labelColor=161b22&logo=github&logoColor=c9d1d9" alt="View the VulnWatch repository"></a>
+
+<br><br>
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Legionaka/pos-system"><img src="https://placehold.co/1600x900/0d1117/484f58?text=TrueMarket+screenshot&font=roboto" alt="TrueMarket screenshot" width="100%"></a>
 
-### [TrueMarket](https://github.com/Legionaka/pos-system)
-<img src="https://img.shields.io/badge/status-built-484f58?style=flat-square&labelColor=161b22" alt="Built">
+<h3><a href="https://github.com/Legionaka/pos-system">TrueMarket</a></h3>
+
+<img src="https://img.shields.io/badge/status-built-484f58?style=flat-square&labelColor=161b22" alt="Built">&nbsp;<sub>Retail · Full stack</sub>
 
 Point-of-sale and inventory system for South African retail, with ZAR/VAT handling and separate views for cashier, manager and owner.
+
+<sub><b>KEY RESULTS</b></sub>
 
 - **Scope:** [ADD NUMBER] products and [ADD NUMBER] user roles supported
 - **Speed:** checkout in [ADD TIME or NUMBER OF STEPS]
 - **Result:** [ADD RESULT, e.g. tested with a real shop, reports generated, stock errors caught]
 
+<br>
+
 <a href="https://github.com/Legionaka/pos-system"><img src="https://img.shields.io/badge/view_repo-%E2%86%92-0d1117?style=for-the-badge&labelColor=161b22&logo=github&logoColor=c9d1d9" alt="View the TrueMarket repository"></a>
+
+<br><br>
 
 </td>
 </tr>
