@@ -49,7 +49,7 @@ legion:
 </tr>
 </table>
 
-<img src="assets/section-featured-projects.png" alt="Section 02, Featured projects: banner introducing VulnWatch, TrueMarket and other work" width="100%">
+<img src="assets/section-featured-projects.png" alt="Section 02, Featured projects: banner introducing VulnWatch and TrueMarket" width="100%">
 
 <!--
   FEATURED PROJECTS: REPLACE THE PLACEHOLDERS
@@ -73,7 +73,7 @@ Vulnerability intelligence feed. Pulls in security advisories, updates and commu
 - **Speed:** search results in [ADD TIME, e.g. under 200 ms]
 - **Reliability:** [ADD RESULT, e.g. test coverage %, uptime, or jobs processed per hour]
 
-<sub>`FastAPI` `PostgreSQL` `Redis` `Celery` `Next.js`</sub>
+<a href="https://github.com/Legionaka/vuln_checker"><img src="https://img.shields.io/badge/view_repo-%E2%86%92-0d1117?style=for-the-badge&labelColor=161b22&logo=github&logoColor=c9d1d9" alt="View the VulnWatch repository"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -89,16 +89,11 @@ Point-of-sale and inventory system for South African retail, with ZAR/VAT handli
 - **Speed:** checkout in [ADD TIME or NUMBER OF STEPS]
 - **Result:** [ADD RESULT, e.g. tested with a real shop, reports generated, stock errors caught]
 
-<sub>`Next.js` `React` `Tailwind CSS` `Node.js` `Supabase`</sub>
+<a href="https://github.com/Legionaka/pos-system"><img src="https://img.shields.io/badge/view_repo-%E2%86%92-0d1117?style=for-the-badge&labelColor=161b22&logo=github&logoColor=c9d1d9" alt="View the TrueMarket repository"></a>
 
 </td>
 </tr>
 </table>
-
-**Other work**
-
-- **[ADD PROJECT NAME]**: [ADD ONE-LINE DESCRIPTION]. [ADD RESULT] · <sub>`[ADD STACK]`</sub>
-- **[ADD PROJECT NAME]**: [ADD ONE-LINE DESCRIPTION]. [ADD RESULT] · <sub>`[ADD STACK]`</sub>
 
 <p align="center"><sub>More on my <a href="https://portfoliov3-ashen-rho.vercel.app"><b>portfolio</b></a> and <a href="https://github.com/Legionaka?tab=repositories"><b>repositories</b></a>.</sub></p>
 
