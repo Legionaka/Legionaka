@@ -43,7 +43,7 @@ The latest checked GitHub Actions run on the `main` branch completed successfull
 - Docker image build.
 - Runtime import smoke test.
 
-[CI workflow definition](https://github.com/Legionaka/ognivar/blob/main/.github/workflows/ci.yml)
+The checked workflow runs lint, formatting, PostgreSQL-backed tests, a Docker image build and a runtime import smoke test.
 
 This is a recorded CI result for the checked commit, not a claim of continuous uptime or production readiness.
 
