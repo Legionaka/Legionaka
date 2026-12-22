@@ -1,148 +1,147 @@
 <div align="center">
 
-<img src="assets/header.png" alt="Legion Cunningham, Junior Software Developer" width="100%">
+<img src="assets/header.png" alt="Legion Cunningham — Software Developer" width="100%">
 
 <a href="https://github.com/Legionaka">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=C9D1D9&center=true&vCenter=true&width=640&lines=Full-stack+web+apps+with+Python+%26+Next.js;Flask+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Supabase;Open+to+internships+%26+junior+roles" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=C9D1D9&center=true&vCenter=true&width=680&lines=Building+useful+software+for+real+workflows;Python+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+PostgreSQL;Exploring+backend+systems+and+applied+AI" alt="Building useful software for real workflows">
 </a>
 
 <p>
-  <a href="https://portfoliov3-ashen-rho.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/legion-cunningham-48bb55348/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"></a>
-  <a href="mailto:legioncunningham@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"></a>
+  <a href="https://portfolio-cqls.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/legion-cunningham-48bb55348/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:legioncunningham@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 </div>
 
 <img src="assets/section-about.png" alt="About" width="100%">
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## About
 
-I like problems that don't make sense until they suddenly do. My projects are built around real workflows in retail and security, and I care about accessible interfaces, sensible architecture and clear documentation.
+I'm Legion Cunningham, an IT Programming student at UniCollege with a strong interest in software engineering, backend development and building practical applications.
 
-- Completing **IT Programming** at UniCollege, graduating **April 2027**
-- **Seven Certiport IT Specialist** certifications
-- Building a vulnerability intelligence platform
-- **Looking for an internship or junior developer role** where I can ship real work and learn from experienced engineers
+I enjoy taking complicated workflows and turning them into software that is understandable, maintainable and useful. My work spans retail operations, security information and data-driven applications. I value thoughtful architecture, reliable data handling, clear documentation and honest engineering.
 
-</td>
-<td width="42%" valign="top">
+- 🎓 **IT Programming**, UniCollege — expected graduation: **April 2027**
+- 🏅 **Seven Certiport IT Specialist certifications**
+- 🧩 Interested in backend engineering, full-stack development and applied AI
+- 🌍 Based in Johannesburg, South Africa
+- 💼 Open to **software development internships and junior developer opportunities**
 
-```yaml
-legion:
-  studying: IT Programming @ UniCollege
-  graduating: April 2027
-  certifications:  # Certiport IT Specialist
-    - Python
-    - JavaScript
-    - HTML and CSS
-    - Computational Thinking
-    - HTML5 Application Development
-    - Software Development
-    - Databases
-  open_to: [internship, junior_dev]
-```
+## Featured projects
 
-</td>
-</tr>
-</table>
+<img src="assets/section-featured-projects.png" alt="Featured projects" width="100%">
 
-<img src="assets/section-featured-projects.png" alt="Section 02, Featured projects: banner introducing VulnWatch and TrueMarket" width="100%">
+### Stock AI — Market Research Agent
 
-<!--
-  FEATURED PROJECTS: REPLACE THE PLACEHOLDERS
-  - Screenshots: save images as assets/vulnwatch.png and assets/truemarket.png (16:9, about 1600x900),
-    then swap each placehold.co URL for the matching assets/ path.
-  - Outcomes: replace every [ADD ...] with a real, checkable result.
--->
+<a href="https://github.com/Legionaka/5SOCmarket_agent"><img src="https://img.shields.io/badge/Python-Research%20%26%20AI-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python research and AI"></a>
+<a href="https://github.com/Legionaka/5SOCmarket_agent"><img src="https://img.shields.io/badge/Status-Active%20development-238636?style=flat-square" alt="Active development"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A stock-market research assistant combining a quantitative forecasting backend with an LLM-powered interface. It ingests historical market data, engineers indicators, evaluates models using chronological walk-forward validation and exposes research tools to an assistant.
 
-<a href="https://github.com/Legionaka/vuln_checker"><img src="https://placehold.co/1600x900/0d1117/484f58?text=VulnWatch+screenshot&font=roboto" alt="VulnWatch screenshot" width="100%"></a>
+- **Data pipeline:** market-data ingestion, cleaning, SQLite storage and incremental updates.
+- **Quantitative analysis:** technical features, probabilistic forecasts, volatility estimates and baseline comparisons.
+- **Model evaluation:** time-ordered validation, leakage checks, calibration diagnostics and uncertainty reporting.
+- **AI integration:** tool-calling assistant with validated arguments, source-aware results and explicit limitations.
 
-<h3><a href="https://github.com/Legionaka/vuln_checker">VulnWatch</a></h3>
+The project is deliberately transparent about model performance: forecasts are research estimates, not trading signals, and the current evaluation does not demonstrate a reliable directional edge.
 
-<img src="https://img.shields.io/badge/status-in_progress-30363d?style=flat-square&labelColor=161b22" alt="In progress">&nbsp;<sub>Security · Backend</sub>
+**Repository:** [Legionaka/5SOCmarket_agent](https://github.com/Legionaka/5SOCmarket_agent)
 
-Vulnerability intelligence feed. Pulls in security advisories, updates and community discussion, and gives each item a verification level using deterministic rules, not AI.
+---
 
-<sub><b>KEY RESULTS</b></sub>
+### TrueMarket — Retail POS & Operations
 
-- **Scale:** [ADD NUMBER] advisories ingested from [ADD NUMBER] sources
-- **Speed:** search results in [ADD TIME, e.g. under 200 ms]
-- **Reliability:** [ADD RESULT, e.g. test coverage %, uptime, or jobs processed per hour]
+<a href="https://github.com/Legionaka/pos-system"><img src="https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16"></a>
+<a href="https://github.com/Legionaka/pos-system"><img src="https://img.shields.io/badge/TypeScript-React-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript and React"></a>
+<a href="https://pos-system-kappa-nine.vercel.app/demo"><img src="https://img.shields.io/badge/Live%20demo-Open-238636?style=flat-square" alt="Open live demo"></a>
 
-<br>
+A point-of-sale and store-operations application designed around the workflows of a South African shop. It brings checkout, inventory, staff operations and reporting into role-specific workspaces.
 
-<a href="https://github.com/Legionaka/vuln_checker"><img src="https://img.shields.io/badge/view_repo-%E2%86%92-0d1117?style=for-the-badge&labelColor=161b22&logo=github&logoColor=c9d1d9" alt="View the VulnWatch repository"></a>
+- **Point of sale:** product lookup, barcode-scanner workflows, multiple payment recording methods, VAT and ZAR handling.
+- **Inventory:** stock adjustments, purchase orders, deliveries, product catalogue and stock counts.
+- **Operations:** cashier, manager, owner and developer workspaces with role-based access.
+- **Data and reliability:** PostgreSQL, Supabase Row Level Security, and an offline sale queue that synchronises when connectivity returns.
 
-<br><br>
+**Repository:** [Legionaka/pos-system](https://github.com/Legionaka/pos-system) · **[Try the live demo](https://pos-system-kappa-nine.vercel.app/demo)**
 
-</td>
-<td width="50%" valign="top">
+---
 
-<a href="https://github.com/Legionaka/pos-system"><img src="https://placehold.co/1600x900/0d1117/484f58?text=TrueMarket+screenshot&font=roboto" alt="TrueMarket screenshot" width="100%"></a>
+### VulnWatch — Vulnerability Intelligence
 
-<h3><a href="https://github.com/Legionaka/pos-system">TrueMarket</a></h3>
+<a href="https://github.com/Legionaka/vuln_checker"><img src="https://img.shields.io/badge/Python-FastAPI-3776AB?style=flat-square&logo=fastapi&logoColor=white" alt="Python and FastAPI"></a>
+<a href="https://github.com/Legionaka/vuln_checker"><img src="https://img.shields.io/badge/Status-Planning%20%26%20design-9A6700?style=flat-square" alt="Planning and design"></a>
 
-<img src="https://img.shields.io/badge/status-built-484f58?style=flat-square&labelColor=161b22" alt="Built">&nbsp;<sub>Retail · Full stack</sub>
+A security-intelligence project focused on bringing vulnerability advisories, patch information, exploitation signals and community discussion into a searchable feed.
 
-Point-of-sale and inventory system for South African retail, with ZAR/VAT handling and separate views for cashier, manager and owner.
+Its central idea is **evidence-based, deterministic verification**: each record should explain which sources and rules support its verification level, rather than relying on an AI-generated verdict.
 
-<sub><b>KEY RESULTS</b></sub>
+- Unified vulnerability records with source attribution and deduplication.
+- Explainable verification rules and an auditable evidence trail.
+- Planned search, filtering and a public API.
+- Architecture planned around FastAPI, PostgreSQL, Redis, background jobs and Next.js.
 
-- **Scope:** [ADD NUMBER] products and [ADD NUMBER] user roles supported
-- **Speed:** checkout in [ADD TIME or NUMBER OF STEPS]
-- **Result:** [ADD RESULT, e.g. tested with a real shop, reports generated, stock errors caught]
+VulnWatch is currently in the planning and design stage; the repository includes product and technical specifications, alongside a clickable frontend prototype.
 
-<br>
+**Repository:** [Legionaka/vuln_checker](https://github.com/Legionaka/vuln_checker)
 
-<a href="https://github.com/Legionaka/pos-system"><img src="https://img.shields.io/badge/view_repo-%E2%86%92-0d1117?style=for-the-badge&labelColor=161b22&logo=github&logoColor=c9d1d9" alt="View the TrueMarket repository"></a>
+## Technologies
 
-<br><br>
+<img src="assets/section-tech-stack.png" alt="Technology stack" width="100%">
 
-</td>
-</tr>
-</table>
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, TypeScript, JavaScript, SQL, HTML, CSS |
+| **Frontend** | React, Next.js, Tailwind CSS |
+| **Backend** | Flask, FastAPI, Node.js, Express |
+| **Data** | PostgreSQL, SQLite, Supabase |
+| **Engineering tools** | Git, GitHub, Docker, pytest, Ruff |
+| **Currently learning** | C#/.NET, backend architecture and distributed systems fundamentals |
 
-<p align="center"><sub>More on my <a href="https://portfoliov3-ashen-rho.vercel.app"><b>portfolio</b></a> and <a href="https://github.com/Legionaka?tab=repositories"><b>repositories</b></a>.</sub></p>
+## Certifications
 
-<img src="assets/section-tech-stack.png" alt="Tech stack" width="100%">
+Seven Certiport IT Specialist certifications:
 
-<table>
-<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=py,js,ts,html,css&theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS"></td></tr>
-<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,express&theme=dark" alt="Flask, FastAPI, Node.js, Express"></td></tr>
-<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="React, Next.js, Tailwind CSS"></td></tr>
-<tr><td><b>Data & infra</b></td><td><img src="https://skillicons.dev/icons?i=postgres,supabase,redis,docker,git&theme=dark" alt="PostgreSQL, Supabase, Redis, Docker, Git"></td></tr>
-</table>
+- Python
+- JavaScript
+- HTML and CSS
+- Computational Thinking
+- HTML5 Application Development
+- Software Development
+- Databases
+
+## Currently focused on
+
+<img src="assets/section-currently.png" alt="Currently" width="100%">
+
+- Developing Stock AI's data, forecasting and research-assistant capabilities.
+- Building out VulnWatch's architecture and evidence-based verification model.
+- Strengthening my understanding of backend design, testing, data integrity, caching and asynchronous processing.
+- Improving the quality of my software through maintainable code, documentation and repeatable verification.
+
+## GitHub activity
 
 <img src="assets/section-github-activity.png" alt="GitHub activity" width="100%">
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Legionaka&hide_border=true&background=0D1117&ring=8B949E&fire=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=484F58&stroke=30363D" alt="GitHub streak" width="70%">
+<img src="https://streak-stats.demolab.com?user=Legionaka&hide_border=true&background=0D1117&ring=8B949E&fire=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=484F58&stroke=30363D" alt="GitHub contribution streak" width="70%">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Legionaka/Legionaka/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Legionaka/Legionaka/output/github-snake-dark.svg" alt="Contribution snake">
-</picture>
+<img src="https://raw.githubusercontent.com/Legionaka/Legionaka/output/github-snake-dark.svg" alt="GitHub contribution activity" width="100%">
 
 </div>
 
-<img src="assets/section-currently.png" alt="Currently" width="100%">
-
-- **Building:** the ingestion and verification engine for VulnWatch
-- **Learning:** C#/.NET, and more backend architecture (caching, queues, rate limiting)
-
-<br>
+---
 
 <div align="center">
 
-**Hiring, or have a project in mind?** Email me at <a href="mailto:legioncunningham@gmail.com">legioncunningham@gmail.com</a>.
+### Let's connect
+
+I'm interested in opportunities where I can contribute to real software, learn from experienced developers and keep growing as an engineer.
+
+**Hiring for an internship or junior developer role?**
+
+<a href="mailto:legioncunningham@gmail.com">legioncunningham@gmail.com</a> · <a href="https://www.linkedin.com/in/legion-cunningham-48bb55348/">LinkedIn</a> · <a href="https://portfolio-cqls.vercel.app">Portfolio</a>
 
 </div>
 
