@@ -2,15 +2,18 @@
 
 <img src="assets/header.png" alt="Legion Cunningham — Software Developer" width="100%">
 
-<a href="https://github.com/Legionaka">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=C9D1D9&center=true&vCenter=true&width=680&lines=Building+useful+software+for+real+workflows;Python+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+PostgreSQL;Exploring+backend+systems+and+applied+AI" alt="Building useful software for real workflows">
-</a>
-
 <p>
-  <a href="https://portfolio-cqls.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/legion-cunningham-48bb55348/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:legioncunningham@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://portfolio-cqls.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/legion-cunningham-48bb55348/">LinkedIn</a> ·
+  <a href="mailto:legioncunningham@gmail.com">Email</a> ·
+  <a href="https://github.com/Legionaka?tab=repositories">Repositories</a>
 </p>
+
+**Software Developer · Backend & Full-Stack Engineering**
+
+*Building practical software with Python, TypeScript and PostgreSQL.*
+
+<sub>Johannesburg, South Africa · Open to software development internships and junior roles</sub>
 
 </div>
 
@@ -18,85 +21,106 @@
 
 ## About
 
-I'm Legion Cunningham, an IT Programming student at UniCollege with a strong interest in software engineering, backend development and building practical applications.
+I'm Legion Cunningham, an IT Programming student at UniCollege (expected graduation: **April 2027**) focused on backend engineering and full-stack application development.
 
-I enjoy taking complicated workflows and turning them into software that is understandable, maintainable and useful. My work spans retail operations, security information and data-driven applications. I value thoughtful architecture, reliable data handling, clear documentation and honest engineering.
+I build software around real workflows: monitoring services and incidents, retail operations, vulnerability intelligence and data-driven research. I enjoy working across the application stack, with particular interest in API design, data integrity, access control, background processing and automated testing.
 
-- 🎓 **IT Programming**, UniCollege — expected graduation: **April 2027**
-- 🏅 **Seven Certiport IT Specialist certifications**
-- 🧩 Interested in backend engineering, full-stack development and applied AI
-- 🌍 Based in Johannesburg, South Africa
-- 💼 Open to **software development internships and junior developer opportunities**
+My approach is to make systems understandable and verifiable: document trade-offs, test important behaviour, expose limitations and avoid claiming more than the evidence supports.
 
-## Featured projects
+- **Education:** IT Programming, UniCollege
+- **Certifications:** Seven Certiport IT Specialist certifications
+- **Location:** Johannesburg, South Africa
+- **Seeking:** Software development internships and junior developer opportunities
 
-<img src="assets/section-featured-projects.png" alt="Featured projects" width="100%">
+## Selected engineering work
 
-### Stock AI — Market Research Agent
+<img src="assets/section-featured-projects.png" alt="Selected engineering work" width="100%">
 
-<a href="https://github.com/Legionaka/5SOCmarket_agent"><img src="https://img.shields.io/badge/Python-Research%20%26%20AI-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python research and AI"></a>
-<a href="https://github.com/Legionaka/5SOCmarket_agent"><img src="https://img.shields.io/badge/Status-Active%20development-238636?style=flat-square" alt="Active development"></a>
+### VulnWatch — Vulnerability Intelligence
 
-A stock-market research assistant combining a quantitative forecasting backend with an LLM-powered interface. It ingests historical market data, engineers indicators, evaluates models using chronological walk-forward validation and exposes research tools to an assistant.
+<a href="https://github.com/Legionaka/vuln_checker"><img src="https://img.shields.io/badge/Repository-Public-238636?style=flat-square&logo=github&logoColor=white" alt="Public repository"></a>
+<a href="https://github.com/Legionaka/vuln_checker/blob/main/STAGE4_REPORT.md"><img src="https://img.shields.io/badge/Engineering%20report-Stage%204-30363d?style=flat-square" alt="Stage 4 engineering report"></a>
 
-- **Data pipeline:** market-data ingestion, cleaning, SQLite storage and incremental updates.
-- **Quantitative analysis:** technical features, probabilistic forecasts, volatility estimates and baseline comparisons.
-- **Model evaluation:** time-ordered validation, leakage checks, calibration diagnostics and uncertainty reporting.
-- **AI integration:** tool-calling assistant with validated arguments, source-aware results and explicit limitations.
+A vulnerability-intelligence application that brings CVE records, advisory evidence, patch context and observed threat signals into a searchable interface. Verification levels are determined by documented rules and source evidence, not by an AI-generated verdict.
 
-The project is deliberately transparent about model performance: forecasts are research estimates, not trading signals, and the current evaluation does not demonstrate a reliable directional edge.
+- **Backend:** FastAPI, PostgreSQL, Redis and Celery workers for ingestion and enrichment.
+- **Frontend:** Next.js and React, with feed, CVE detail, source-health, changelog and live-observation views.
+- **Data engineering:** source-aware ingestion, deduplication, freshness metadata and background backfill workflows.
+- **Responsible presentation:** evidence trails and source context; geographic observations are not presented as attribution.
 
-**Repository:** [Legionaka/5SOCmarket_agent](https://github.com/Legionaka/5SOCmarket_agent)
+<img src="https://raw.githubusercontent.com/Legionaka/vuln_checker/main/docs/screenshots/feed-1280.png" alt="VulnWatch vulnerability intelligence feed at desktop width" width="100%">
+
+**Verification note:** the Stage 4 report records 97 backend tests, 22 frontend unit tests and 18 Playwright browser tests passing, plus zero reported axe violations across the documented pages and viewport sizes. A later source-freshness follow-up records a focused frontend test attempt that stalled before returning a result. Treat these as recorded validation snapshots, not proof that the current HEAD has a fully green CI run or that the application is deployed.
+
+**[Explore the public repository](https://github.com/Legionaka/vuln_checker)** · **[Read the engineering report](https://github.com/Legionaka/vuln_checker/blob/main/STAGE4_REPORT.md)**
 
 ---
 
-### TrueMarket — Retail POS & Operations
+### TrueMarket — Retail POS & Store Operations
 
-<a href="https://github.com/Legionaka/pos-system"><img src="https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16"></a>
-<a href="https://github.com/Legionaka/pos-system"><img src="https://img.shields.io/badge/TypeScript-React-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript and React"></a>
+<a href="https://github.com/Legionaka/pos-system"><img src="https://img.shields.io/badge/Repository-Public-238636?style=flat-square&logo=github&logoColor=white" alt="Public repository"></a>
 <a href="https://pos-system-kappa-nine.vercel.app/demo"><img src="https://img.shields.io/badge/Live%20demo-Open-238636?style=flat-square" alt="Open live demo"></a>
 
 A point-of-sale and store-operations application designed around the workflows of a South African shop. It brings checkout, inventory, staff operations and reporting into role-specific workspaces.
 
-- **Point of sale:** product lookup, barcode-scanner workflows, multiple payment recording methods, VAT and ZAR handling.
-- **Inventory:** stock adjustments, purchase orders, deliveries, product catalogue and stock counts.
-- **Operations:** cashier, manager, owner and developer workspaces with role-based access.
-- **Data and reliability:** PostgreSQL, Supabase Row Level Security, and an offline sale queue that synchronises when connectivity returns.
+- **Checkout:** product search, barcode-scanner workflows, held carts, receipt handling, cash/card/EFT/QR payment recording and ZAR/VAT support.
+- **Inventory:** product catalogue, deliveries, purchase orders, stock adjustments and reviewed stock counts.
+- **Operations:** separate Cashier, Manager, Owner and Dev workspaces, with access enforced through Supabase Row Level Security.
+- **Reliability:** an offline sale queue that synchronises when connectivity returns.
 
-**Repository:** [Legionaka/pos-system](https://github.com/Legionaka/pos-system) · **[Try the live demo](https://pos-system-kappa-nine.vercel.app/demo)**
+<img src="https://raw.githubusercontent.com/Legionaka/pos-system/master/docs/screenshots/cashier-point-of-sale.webp" alt="TrueMarket cashier point-of-sale workspace" width="100%">
+
+**Stack:** Next.js 16, React 19, TypeScript, Supabase, PostgreSQL, Tailwind CSS 4 and Zod.
+
+**[Explore the public repository](https://github.com/Legionaka/pos-system)** · **[Try the demo](https://pos-system-kappa-nine.vercel.app/demo)**
 
 ---
 
-### VulnWatch — Vulnerability Intelligence
+### OGNIVAR Monitor — Application Reliability
 
-<a href="https://github.com/Legionaka/vuln_checker"><img src="https://img.shields.io/badge/Python-FastAPI-3776AB?style=flat-square&logo=fastapi&logoColor=white" alt="Python and FastAPI"></a>
-<a href="https://github.com/Legionaka/vuln_checker"><img src="https://img.shields.io/badge/Status-Planning%20%26%20design-9A6700?style=flat-square" alt="Planning and design"></a>
+<badge color="warning">Private source repository</badge>
 
-A security-intelligence project focused on bringing vulnerability advisories, patch information, exploitation signals and community discussion into a searchable feed.
+An application-reliability backend for registering HTTP/HTTPS services, scheduling health checks, recording availability history and managing incidents.
 
-Its central idea is **evidence-based, deterministic verification**: each record should explain which sources and rules support its verification level, rather than relying on an AI-generated verdict.
+- **Monitoring:** scheduled and manual checks processed by a separate worker.
+- **Incident lifecycle:** failure detection, deduplication, acknowledgement, recovery and event history.
+- **Multi-tenancy:** organisation memberships, role-based permissions and tenant-scoped API keys.
+- **Security engineering:** Argon2id password hashing, hashed credentials, audit history and validated outbound monitoring targets.
+- **Engineering quality:** PostgreSQL-backed jobs, Alembic migrations, pytest, Ruff and Docker-based CI.
 
-- Unified vulnerability records with source attribution and deduplication.
-- Explainable verification rules and an auditable evidence trail.
-- Planned search, filtering and a public API.
-- Architecture planned around FastAPI, PostgreSQL, Redis, background jobs and Next.js.
+The latest checked CI run on the private repository's `main` branch passed on **22 December 2026**, including lint, formatting, PostgreSQL-backed tests, Docker image build and runtime import smoke test. The project is not presented as a publicly deployed production service.
 
-VulnWatch is currently in the planning and design stage; the repository includes product and technical specifications, alongside a clickable frontend prototype.
+**[Read the public engineering case study](projects/ognivar-monitor.md)**
 
-**Repository:** [Legionaka/vuln_checker](https://github.com/Legionaka/vuln_checker)
+---
 
-## Technologies
+## Additional engineering work
 
-<img src="assets/section-tech-stack.png" alt="Technology stack" width="100%">
+### Stock AI — Market Research Agent
 
-| Area | Technologies |
+<badge color="warning">Private source repository</badge>
+
+A Python research application combining a historical market-data pipeline, statistical forecasting, walk-forward model evaluation and an LLM interface that calls validated backend tools.
+
+The work includes leakage-aware feature engineering, chronological validation, probability calibration, baseline comparisons, uncertainty reporting and explicit limits on what the forecasts can establish.
+
+The repository records **328 offline tests passing** in a local verification on 21 December 2026. The project has no demonstrated directional forecasting edge, no completed prospective forward test and no hosted production API.
+
+**[Read the public engineering case study](projects/stock-ai.md)**
+
+## Technical skills in context
+
+| Area | Technologies and project evidence |
 |---|---|
-| **Languages** | Python, TypeScript, JavaScript, SQL, HTML, CSS |
-| **Frontend** | React, Next.js, Tailwind CSS |
-| **Backend** | Flask, FastAPI, Node.js, Express |
-| **Data** | PostgreSQL, SQLite, Supabase |
-| **Engineering tools** | Git, GitHub, Docker, pytest, Ruff |
-| **Currently learning** | C#/.NET, backend architecture and distributed systems fundamentals |
+| **Languages** | Python, TypeScript, JavaScript, SQL, HTML and CSS |
+| **Backend and APIs** | FastAPI (OGNIVAR, VulnWatch), Flask (Stock AI), REST API design |
+| **Frontend** | React and Next.js (TrueMarket, VulnWatch), Tailwind CSS |
+| **Databases** | PostgreSQL (OGNIVAR, VulnWatch, TrueMarket), SQLite (Stock AI), Supabase |
+| **Background processing** | PostgreSQL-backed workers, Redis and Celery |
+| **Testing and quality** | pytest, pytest-cov, Ruff, Playwright, Vitest, axe, GitHub Actions |
+| **Delivery and tooling** | Docker, Docker Compose, Git and GitHub |
+
+I am currently developing my knowledge of **C#/.NET**, system design and distributed-systems fundamentals. Technologies in this section are not intended as proficiency ratings; project links and case studies show where they have been applied.
 
 ## Certifications
 
@@ -110,26 +134,24 @@ Seven Certiport IT Specialist certifications:
 - Software Development
 - Databases
 
-## Currently focused on
+## Current focus
 
-<img src="assets/section-currently.png" alt="Currently" width="100%">
+<img src="assets/section-currently.png" alt="Current focus" width="100%">
 
-- Developing Stock AI's data, forecasting and research-assistant capabilities.
-- Building out VulnWatch's architecture and evidence-based verification model.
-- Strengthening my understanding of backend design, testing, data integrity, caching and asynchronous processing.
-- Improving the quality of my software through maintainable code, documentation and repeatable verification.
+- Continuing OGNIVAR Monitor's incident-management and reliability milestones.
+- Improving VulnWatch's source freshness, ingestion and evidence presentation.
+- Strengthening software design, automated testing, data integrity and secure API development.
+- Building a portfolio of documented work with reproducible checks and honest project status.
 
-## GitHub activity
+## Engineering principles
 
-<img src="assets/section-github-activity.png" alt="GitHub activity" width="100%">
+**Build for real workflows.** Start with the people and processes the software is meant to support.
 
-<div align="center">
+**Make behaviour testable.** Prefer clear boundaries, repeatable checks and useful failure handling.
 
-<img src="https://streak-stats.demolab.com?user=Legionaka&hide_border=true&background=0D1117&ring=8B949E&fire=E6EDF3&currStreakLabel=E6EDF3&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=484F58&stroke=30363D" alt="GitHub contribution streak" width="70%">
+**Treat security as part of the design.** Consider access control, credential handling, tenant isolation and safe defaults early.
 
-<img src="https://raw.githubusercontent.com/Legionaka/Legionaka/output/github-snake-dark.svg" alt="GitHub contribution activity" width="100%">
-
-</div>
+**Be precise about evidence.** Distinguish completed implementation from planned work, test results from production reliability, and research output from proven outcomes.
 
 ---
 
@@ -137,11 +159,9 @@ Seven Certiport IT Specialist certifications:
 
 ### Let's connect
 
-I'm interested in opportunities where I can contribute to real software, learn from experienced developers and keep growing as an engineer.
+I'm looking for an opportunity to contribute to a software team, learn from experienced engineers and take ownership of meaningful development work.
 
-**Hiring for an internship or junior developer role?**
-
-<a href="mailto:legioncunningham@gmail.com">legioncunningham@gmail.com</a> · <a href="https://www.linkedin.com/in/legion-cunningham-48bb55348/">LinkedIn</a> · <a href="https://portfolio-cqls.vercel.app">Portfolio</a>
+**[Portfolio](https://portfolio-cqls.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/legion-cunningham-48bb55348/)** · **[Email](mailto:legioncunningham@gmail.com)**
 
 </div>
 
