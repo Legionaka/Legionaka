@@ -78,7 +78,7 @@ A point-of-sale and store-operations application designed around the workflows o
 
 ### OGNIVAR Monitor — Application Reliability
 
-<badge color="warning">Private source repository</badge>
+**Private source repository · public technical overview below**
 
 An application-reliability backend for registering HTTP/HTTPS services, scheduling health checks, recording availability history and managing incidents.
 
@@ -98,7 +98,7 @@ The latest checked CI run on the private repository's `main` branch passed on **
 
 ### Stock AI — Market Research Agent
 
-<badge color="warning">Private source repository</badge>
+**Private source repository · public technical overview below**
 
 A Python research application combining a historical market-data pipeline, statistical forecasting, walk-forward model evaluation and an LLM interface that calls validated backend tools.
 
